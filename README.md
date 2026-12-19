@@ -55,9 +55,3 @@ Open a terminal inside the unit folder and run the script:
 cd Unit_1
 python q1_1_number_suite.py
 ```
-
-Notes:
-- **Q2.1** must be run from inside `Unit_2/` so that `billing_utils.py` can be imported.
-- **Q4.1, Q4.2, Q5.2, Q5.3** generate their own input and output files in their unit folder.
-- **Q1.1, Q1.2, Q2.1, Q2.2, Q3.1** are interactive and ask for input in the console.
-- **Q3.2** needs no input and prints the payroll report directly.
